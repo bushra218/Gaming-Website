@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Future Gaming</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+<div class="cursor"></div>
+
+<header>
+  <h1>🎮 Future Gaming</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h2>ENTER THE FUTURE</h2>
+  <p>Next Gen Gaming Experience</p>
+  <button onclick="scrollToGames()">Explore</button>
+</section>
+
+<section class="filters">
+  <button onclick="filterGames('all')">All</button>
+  <button onclick="filterGames('fps')">FPS</button>
+  <button onclick="filterGames('rpg')">RPG</button>
+  <button onclick="filterGames('battle')">Battle Royale</button>
+  <button onclick="filterGames('openworld')">Open World</button>
+  <button onclick="filterGames('sports')">Sports</button>
+  <button onclick="filterGames('racing')">Racing</button>
+</section>
+
+<section id="games" class="games">
+
+  <a href="https://callofduty.fandom.com/wiki/Call_of_Duty_Wiki" target="_blank"><div class="game-card" data-category="fps"><img src="https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781608879335/call-of-duty-the-poster-collection-9781608879335_hr.jpg"><h3>Call of Duty</h3></div></a>
+  <a href="https://valorant.fandom.com/wiki/VALORANT_Wiki" target="_blank"><div class="game-card" data-category="fps"><img src="https://i.pinimg.com/736x/79/aa/f7/79aaf76e647b1eac1329b41a661ab60d.jpg"><h3>Valorant</h3></div></a>
+  <a href="https://counterstrike.fandom.com/wiki/Counter-Strike_2" target="_blank"><div class="game-card" data-category="fps"><img src="https://i.pinimg.com/736x/55/b9/2e/55b92e64100c309f8bd7dbcac3437a1f.jpg"><h3>Counter Strike 2</h3></div></a>
+
+  <a href="https://witcher.fandom.com/wiki/The_Witcher_3:_Wild_Hunt" target="_blank"><div class="game-card" data-category="rpg"><img src="https://image.api.playstation.com/vulcan/ap/rnd/202211/0711/kh4MUIuMmHlktOHar3lVl6rY.png"><h3>Witcher 3</h3></div></a>
+  <a href="https://eldenring.fandom.com/wiki/Elden_Ring_Wiki" target="_blank"><div class="game-card" data-category="rpg"><img src="https://www.pngmart.com/files/23/Elden-Ring-PNG-Image.png"><h3>Elden Ring</h3></div></a>
+  <a href="https://elderscrolls.fandom.com/wiki/Skyrim" target="_blank"><div class="game-card" data-category="rpg"><img src="https://www.pngkey.com/png/detail/143-1437863_skyrim-logo-elder-scrolls-v-skyrim.png"><h3>Skyrim</h3></div></a>
+
+  <a href="https://fortnite.fandom.com/wiki/Fortnite_Wiki" target="_blank"><div class="game-card" data-category="battle"><img src="https://m.media-amazon.com/images/M/MV5BMTZlMmIxM2EtN2Y4Zi00M2ZhLTk3NzgtNjJmZTU0MTQ3YjcwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"><h3>Fortnite</h3></div></a>
+  <a href="https://pubg.fandom.com/wiki/PLAYERUNKNOWNS_BATTLEGROUNDS_Wiki" target="_blank"><div class="game-card" data-category="battle"><img src="https://www.freeiconspng.com/thumbs/pubg/pubg-circle-battlegrounds-photo-23.png"><h3>PUBG</h3></div></a>
+  <a href="https://apexlegends.fandom.com/wiki/Apex_Legends_Wiki" target="_blank"><div class="game-card" data-category="battle"><img src="https://www.freepnglogos.com/uploads/apex-legends-logo-png/apex-legends-logo-png-circle-hd-download-1.png"><h3>Apex Legends</h3></div></a>
+
+  <a href="https://gta.fandom.com/wiki/Grand_Theft_Auto_V" target="_blank"><div class="game-card" data-category="openworld"><img src="https://gamerspotstorage01.s3.ap-south-1.amazonaws.com/wp-content/uploads/2023/05/23134358/GTAV.jpg"><h3>GTA V</h3></div></a>
+  <a href="https://reddead.fandom.com/wiki/Red_Dead_Redemption_2" target="_blank"><div class="game-card" data-category="openworld"><img src="https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png"><h3>RDR 2</h3></div></a>
+  <a href="https://cyberpunk.fandom.com/wiki/Cyberpunk_Wiki" target="_blank"><div class="game-card" data-category="openworld"><img src="https://www.pngarts.com/files/10/Cyberpunk-2077-PNG-Free-Download.png"><h3>Cyberpunk</h3></div></a>
+
+  <a href="https://easportsfc.fandom.com/wiki/FIFA_23" target="_blank"><div class="game-card" data-category="sports"><img src="https://assetsio.gnwcdn.com/co4zw5.jpg?width=2048&height=2048&fit=bounds&quality=85&format=jpg&auto=webp"><h3>FIFA 23</h3></div></a>
+  <a href="https://nba2k.fandom.com/wiki/NBA_2K24" target="_blank"><div class="game-card" data-category="sports"><img src="https://store-images.s-microsoft.com/image/apps.11707.14423489333868900.58a90c8e-57f0-49bc-9fbd-69a18e6c4821.cf8ccf93-b69b-442e-a783-11b4d1519e71"><h3>NBA 2K24</h3></div></a>
+
+  <a href="https://forza.fandom.com/wiki/Forza_Horizon" target="_blank"><div class="game-card" data-category="racing"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB0gsq43oVb1a4S-MD2NUrogvmu7Hc77m4RA&s"><h3>Forza Horizon</h3></div></a>
+  <a href="https://nfs.fandom.com/wiki/Need_for_Speed_Wiki" target="_blank"><div class="game-card" data-category="racing"><img src="https://image.api.playstation.com/vulcan/ap/rnd/202210/3121/Xz6kd2CORZxe8JnfNJwvA35A.png"><h3>NFS</h3></div></a>
+
+  <a href="https://battlefield.fandom.com/wiki/Battlefield_Wiki" target="_blank"><div class="game-card" data-category="fps"><img src="https://cdn1.epicgames.com/offer/52f57f57120c440fad9bfa0e6c279317/EGS_Battlefield2042EliteEdition_DICE_Editions_S2_1200x1600-bef1a673528b2a0f38b0c0947203e06c"><h3>Battlefield</h3></div></a>
+  <a href="https://darksouls.fandom.com/wiki/Dark_Souls_Wiki" target="_blank"><div class="game-card" data-category="rpg"><img src="https://upload.wikimedia.org/wikipedia/en/8/8d/Dark_Souls_Cover_Art.jpg"><h3>Dark Souls</h3></div></a>
+  <a href="https://callofduty.fandom.com/wiki/Call_of_Duty:_Warzone" target="_blank"><div class="game-card" data-category="battle"><img src="https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/02/call-of-duty-warzone.jpg"><h3>Warzone</h3></div></a>
+  <a href="https://watchdogs.fandom.com/wiki/Watch_Dogs_Wiki" target="_blank"><div class="game-card" data-category="openworld"><img src="https://m.media-amazon.com/images/M/MV5BMjRhMmRhYjItMmFkNC00MDk0LTkxMDMtZmY3ZWEwMDJjNmFkXkEyXkFqcGc@._V1_.jpg"><h3>Watch Dogs</h3></div></a>
+
+</section>
+
+<footer>
+  <p>🔥 Built for Gamers</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

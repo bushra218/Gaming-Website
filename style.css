@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Orbitron';
+}
+
+body {
+  background: black;
+  color: white;
+  overflow-x: hidden;
+}
+
+#bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* CURSOR */
+.cursor {
+  width: 20px;
+  height: 20px;
+  border: 2px solid cyan;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+}
+
+/* NAV */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  position: fixed;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero h2 {
+  font-size: 60px;
+  text-shadow: 0 0 30px cyan;
+}
+
+/* FILTER */
+.filters {
+  text-align: center;
+  margin: 20px;
+}
+
+.filters button {
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid cyan;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.filters button:hover {
+  background: cyan;
+  color: black;
+}
+
+/* GAMES */
+.games {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.game-card {
+  width: 220px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.game-card img {
+  width: 100%;
+}
+
+.game-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px cyan;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+}
